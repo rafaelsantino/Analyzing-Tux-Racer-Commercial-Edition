@@ -132,12 +132,17 @@ as seen in the manual screenshots it is noticeable that the course previews show
 
 in april 2 2026, tux racer arcade got archived, so i will analyze it too.
 
-it seems to include the course editor, which i got to run on wish tcl interpreter:
+it seems to include the tux racer editor, which i got to run on the game:
 
-![Screenshot](https://raw.githubusercontent.com/rafaelsantino/Analyzing-Tux-Racer-Commercial-Edition/refs/heads/main/tux%20racer%20editor%20working%20on%20wish%20yay.png)
-(image is small cause i couldnt get anything else working, need to get tk and tix loaded correctly on tux racer to get further)
+![Screenshot](https://raw.githubusercontent.com/rafaelsantino/Analyzing-Tux-Racer-Commercial-Edition/refs/heads/main/tux%20racer%20editor%20working%20in-game.png)
 
-also it includes the .sh files to compile the source code
+i also uploaded the patch which you can find here: https://github.com/rafaelsantino/Tux-Racer-Patches
+
+the tux racer editor includes many tools meant for development, tools such as: Alias Animations Linker, Course editor, and tools to create instances of objects.
+
+it also includes an Browser which for some reason only shows the classes folder, but when opened via specific ways it is possible to see the other folders.
+
+also it includes the .sh files to compile the source code, ( which include mentions of the antartic cup being not finished )
 
 checking leftover config files it is possible to say that the directory where the source code of tux racer arcade edition is "/home/jasbahr/Projects/roxor-tuxracer/"
 
