@@ -128,7 +128,7 @@ as seen in the manual screenshots it is noticeable that the course previews show
 
 ![Screenshot](https://raw.githubusercontent.com/rafaelsantino/Analyzing-Tux-Racer-Commercial-Edition/refs/heads/main/practice_select.png)
 
-also screenshots from this build are still there as previews specifically in Snowy Valley and Winter Canyon, Town Traverse seems to have an outdated screenshot but that was still more updated than the other ones, ( specific differences: sky still was the one from 0.61, along with lighting, and the debug info was disabled. )
+also screenshots from this build are still there as previews specifically in Snowy Valley, Winter Canyon, and Town Traverse seems to have an outdated screenshot but that was still more updated than the other ones, ( specific differences: sky still was the one from 0.61, along with lighting, and the debug info was disabled. )
 
 # Arcade Edition
 
