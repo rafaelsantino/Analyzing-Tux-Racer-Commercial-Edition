@@ -97,6 +97,7 @@ which could mean that it was originally supposed to be sammy
 same happens with neva, the texture file names are gown instead of neva.
 
 # Software used in development
+these were extracted from file metadata
 
 Sound Forge 4.5 - Audio
 
