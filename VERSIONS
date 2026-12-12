@@ -1,0 +1,8 @@
+this list tells which versions were found and which are lost.
+
+1. 1.1 - FOUND, most common version
+2. 1.1.1 - FOUND, a linux patch for 1.1, which is supposed to fix a glx issue
+3. 1.0.003 - FOUND, a random youtuber had it, along with downloads, so i archived it inmediatly
+4. 1.0.002 - LOST, couldnt find a single person or website that had it, however it is mentioned in the README of every version after 1.0.001
+5. 1.0.001 - FOUND, a abandonware website had a portugese version of the game which the version was 1.0.001, but the language didnt matter because it is just a config file property
+6. 1.0 - ???, this version is not even on the README but it is mentioned by a user in youtube, might be actually 1.0.001
